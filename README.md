@@ -227,3 +227,12 @@ narrow viewport — the bar is hidden ≥1024px):
 npm install
 npm run playground
 ```
+
+## Star History
+
+<a href="https://github.com/opencue/medusa-mobile-tabbar/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/medusa-mobile-tabbar&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/medusa-mobile-tabbar" src="https://api.star-history.com/svg?repos=opencue/medusa-mobile-tabbar&amp;type=Date">
+  </picture>
+</a>
